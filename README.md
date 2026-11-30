@@ -15,34 +15,31 @@
 
 ---
 
+
 ### a little about me
 
-i am particularly interested in the intersection of mathematical theory,
-computational intelligence, and systems that interact with the real world.
+i like understanding why things work, describing them
+mathematically, and occasionally making them work myself.
 
 <!-- update when life changes -->
 
 **currently:** applied mathematics @ uc berkeley  
-**research:** robotics & intelligent systems  
-**interested in:** stochastic systems, optimization,
-and computational intelligence
+**research:** humanoid robotics @ ember center
 
 <!-- end of life updates -->
 
-### current pursuits
+### things i'm working on
 
-- **physical intelligence** — humanoid robotics, perception & control
-- **artificial intelligence** — reinforcement learning & computer vision
-- **quantum theory** — independent study & mathematical foundations
-- **financial mathematics** — stochastic systems & market microstructure
-- **computational mathematics** — optimization & numerical simulation
+- **physical intelligence** — humanoid perception, prediction & control
+- **computational geometry** — reconstructing 3d spaces from 2d information
+- **financial systems** — exploring market simulation & reinforcement learning
 
-### currently curious about
+### intellectual rabbit holes
 
-```text
+```
   stochastic processes       quantum information
-  geometric reconstruction   decision theory
-  dynamical systems          computational finance
+  dynamical systems          decision theory
+  numerical analysis         market microstructure
 ```
 
 ### a few of my favorite things

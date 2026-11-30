@@ -17,9 +17,7 @@
 
 ### a little about me
 
-i study mathematics and build things.
-
-particularly interested in the intersection of mathematical theory,
+i am particularly interested in the intersection of mathematical theory,
 computational intelligence, and systems that interact with the real world.
 
 <!-- update when life changes -->

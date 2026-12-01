@@ -3,7 +3,7 @@
 
 # nimita mishra ♡
 
-`applied mathematics @ uc berkeley`
+`mathematics · intelligence · systems`
 
 <img src="./assets/attractor.svg" width="440" alt="Mathematical orbit geometry"/>
 
@@ -15,11 +15,10 @@
 
 ---
 
-
 ### a little about me
 
-i like understanding why things work, describing them
-mathematically, and occasionally making them work myself.
+i like formulating problems mathematically, solving them
+computationally, and seeing whether reality agrees.
 
 <!-- update when life changes -->
 
@@ -30,16 +29,19 @@ mathematically, and occasionally making them work myself.
 
 ### things i'm working on
 
-- **physical intelligence** — humanoid perception, prediction & control
-- **computational geometry** — reconstructing 3d spaces from 2d information
-- **financial systems** — exploring market simulation & reinforcement learning
+| | |
+| :---: | :--- |
+| $\hat{x}_{t\mid t}$ | **physical intelligence** — probabilistic state estimation, trajectory prediction & humanoid control |
+| $\mathbb{R}^2 \rightarrow \mathbb{R}^3$ | **computational geometry** — geometric inference, spatial reconstruction & inverse problems |
+| $\pi^*$ | **financial systems** — exploring market simulation, reinforcement learning & sequential decision-making |
 
 ### intellectual rabbit holes
 
-```
-  stochastic processes       quantum information
-  dynamical systems          decision theory
-  numerical analysis         market microstructure
+```text
+  stochastic processes          quantum information
+  partially observable systems  dynamical systems
+  geometric inverse problems    market microstructure
+  optimal control               numerical analysis
 ```
 
 ### a few of my favorite things
